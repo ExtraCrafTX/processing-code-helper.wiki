@@ -1,0 +1,4 @@
+The file used to modify auto-completes can be found in your processing app folder, in a folder called CodeHelper. It will be called autocompletes.txt
+
+### File Structure
+Each pair of two lines represents an auto-complete. The first line specifies the regex to match with the line. If this regex matches, the autocomplete will be applied. If two auto-complete regexes match the same line, the first one that matches will be used. The second line specifies what text should be inserted in place of the regex matched text. Groups can be used, and {0} will be replaced with a new line followed by the number of spaces needed to match the indentation that the line was started at. Apostrophes (') and left curly brackets ({) cannot be used in these. If you would like to use a left curly brace enclose it in apostrophes ('{') and if you want to use an apostrophe use two apostrophes instead ('').
